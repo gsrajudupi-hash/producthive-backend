@@ -1,0 +1,105 @@
+{
+    "name": "Mechanical Keyboard",
+    "brand": "Corsair",
+    "madein": "China",
+    "price": 4599
+}
+
+{
+    "name": "Wireless Router",
+    "brand": "TP-Link",
+    "madein": "Vietnam",
+    "price": 2999
+}
+
+{
+    "name": "External Hard Drive 1TB",
+    "brand": "Seagate",
+    "madein": "Thailand",
+    "price": 5499
+}
+
+{
+    "name": "USB Flash Drive 64GB",
+    "brand": "SanDisk",
+    "madein": "Malaysia",
+    "price": 699
+}
+
+{
+    "name": "LED Monitor 24 inch",
+    "brand": "Dell",
+    "madein": "China",
+    "price": 12499
+}
+
+{
+    "name": "Gaming Headset",
+    "brand": "HyperX",
+    "madein": "China",
+    "price": 3499
+}
+
+{
+    "name": "Laptop Stand",
+    "brand": "Portronics",
+    "madein": "India",
+    "price": 1299
+}
+
+{
+    "name": "Webcam HD 1080p",
+    "brand": "HP",
+    "madein": "China",
+    "price": 2599
+}
+
+{
+    "name": "Bluetooth Speaker",
+    "brand": "JBL",
+    "madein": "Mexico",
+    "price": 3999
+}
+
+{
+    "name": "Graphics Card RTX 4060",
+    "brand": "MSI",
+    "madein": "Taiwan",
+    "price": 32999
+}
+
+{
+    "name": "Dual Band WiFi Router",
+    "brand": "Netgear",
+    "madein": "China",
+    "price": 3499
+}
+
+
+{
+    "name": "Router Gigabit Broadband ",
+    "brand": "D-Link",
+    "madein": "Taiwan",
+    "price": 2799
+}
+
+{
+    "name": "Smart Router Mesh ",
+    "brand": "Asus",
+    "madein": "Vietnam",
+    "price": 5999
+}
+
+{
+    "name": "Gaming Laptop 15.6 inch",
+    "brand": "ASUS",
+    "madein": "China",
+    "price": 74999
+}
+
+{
+    "name": "Ultrabook Laptop 14 inch",
+    "brand": "Lenovo",
+    "madein": "India",
+    "price": 62999
+}
